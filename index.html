@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASvybe Studios | Premium Photography & Cinematography</title>
+    <meta name="description" content="Capturing Moments, Creating Legacies. ASvybe Studios offers ultra-premium wedding photography, high-fashion portraits, commercial shoots, and cinematography.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                AS<span>vybe</span> <span class="logo-studio">STUDIOS</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#stories" class="nav-link">Stories</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#pricing" class="nav-link">Packages</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="#reserve" class="btn btn-primary-glow btn-sm">Book Shoot</a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Premium Photography & Cinematography</span>
+                <h1 class="hero-title">Capturing Moments,<br><span class="text-gold">Creating Legacies.</span></h1>
+                <p class="hero-desc">We frame your most precious emotions into timeless, cinematic visual art. Serving luxury events, high-fashion editorials, and premium commercial projects worldwide.</p>
+                <div class="hero-ctas">
+                    <a href="#reserve" class="btn btn-primary-glow">Book a Shoot</a>
+                    <a href="#portfolio" class="btn btn-secondary-outline">Explore Portfolio</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="mouse-icon"><span class="wheel"></span></span>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Featured Stories Section -->
+    <section id="stories" class="stories-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Visual Editorials</span>
+                <h2 class="section-title">Featured Stories</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Swipe/Drag horizontal carousel -->
+            <div class="stories-carousel-container">
+                <button class="carousel-nav prev" id="carouselPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="carousel-nav next" id="carouselNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                
+                <div class="stories-carousel" id="storiesCarousel">
+                    <!-- Indian Royal Wedding -->
+                    <div class="story-card" style="background-image: url('https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?auto=format&fit=crop&w=800&q=80');">
+                        <div class="story-overlay"></div>
+                        <div class="story-glass-footer">
+                            <div class="story-meta">
+                                <span class="story-tag">Weddings</span>
+                                <h3 class="story-card-title">The Royal Jaipur Wedding</h3>
+                                <p class="story-location"><i class="fa-solid fa-location-dot"></i> City Palace, Jaipur</p>
+                            </div>
+                            <a href="#portfolio" class="story-arrow-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Vintage Portrait -->
+                    <div class="story-card" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80');">
+                        <div class="story-overlay"></div>
+                        <div class="story-glass-footer">
+                            <div class="story-meta">
+                                <span class="story-tag">Portraits</span>
+                                <h3 class="story-card-title">Vintage Monochrome Portraits</h3>
+                                <p class="story-location"><i class="fa-solid fa-location-dot"></i> Studio ASvybe, Mumbai</p>
+                            </div>
+                            <a href="#portfolio" class="story-arrow-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cinematic Love Story -->
+                    <div class="story-card" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80');">
+                        <div class="story-overlay"></div>
+                        <div class="story-glass-footer">
+                            <div class="story-meta">
+                                <span class="story-tag">Cinematography</span>
+                                <h3 class="story-card-title">Golden Hour Silhouette</h3>
+                                <p class="story-location"><i class="fa-solid fa-location-dot"></i> Udaipur Lakes, Rajasthan</p>
+                            </div>
+                            <a href="#portfolio" class="story-arrow-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- High Fashion Editorial -->
+                    <div class="story-card" style="background-image: url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80');">
+                        <div class="story-overlay"></div>
+                        <div class="story-glass-footer">
+                            <div class="story-meta">
+                                <span class="story-tag">Fashion</span>
+                                <h3 class="story-card-title">Neon Avant-Garde Editorial</h3>
+                                <p class="story-location"><i class="fa-solid fa-location-dot"></i> Skyline Rooftop, Delhi</p>
+                            </div>
+                            <a href="#portfolio" class="story-arrow-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Masterpieces</span>
+                <h2 class="section-title">Portfolio Gallery</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Categories Filter -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-category="all">All Works</button>
+                <button class="filter-btn" data-category="weddings">Weddings</button>
+                <button class="filter-btn" data-category="portraits">Portraits</button>
+                <button class="filter-btn" data-category="commercial">Commercial</button>
+                <button class="filter-btn" data-category="maternity">Maternity & Baby</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Weddings 1 -->
+                <div class="grid-item item-wide" data-category="weddings" data-src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" data-title="Eternal Promises" data-desc="A candid shot capturing the raw emotion of the vows ceremony.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding Vows" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Weddings</span>
+                                <h4 class="item-title">Eternal Promises</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portraits 1 -->
+                <div class="grid-item" data-category="portraits" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80" data-title="Soulful Reflections" data-desc="Studio studio lighting emphasizing structural features and intense expression.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Male Portrait" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Portraits</span>
+                                <h4 class="item-title">Soulful Reflections</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial 1 -->
+                <div class="grid-item" data-category="commercial" data-src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80" data-title="Sonic Premium" data-desc="Luxury headphone product photography detailing the materials and build.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Commercial Headphone" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Commercial</span>
+                                <h4 class="item-title">Sonic Premium</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maternity 1 -->
+                <div class="grid-item item-high" data-category="maternity" data-src="https://images.unsplash.com/photo-1559734885-30319df777b7?auto=format&fit=crop&w=1200&q=80" data-title="Beginning of Life" data-desc="Graceful silhouette capturing the magical expectation of motherhood.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559734885-30319df777b7?auto=format&fit=crop&w=800&q=80" alt="Maternity Silhouette" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Maternity</span>
+                                <h4 class="item-title">Beginning of Life</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weddings 2 -->
+                <div class="grid-item" data-category="weddings" data-src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80" data-title="Gilded Happiness" data-desc="Sparkler exit capturing pure laughter and celebration.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple Sparklers" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Weddings</span>
+                                <h4 class="item-title">Gilded Happiness</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portraits 2 -->
+                <div class="grid-item item-wide" data-category="portraits" data-src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80" data-title="Expressions in Light" data-desc="Soft, natural window lighting emphasizing a radiant portrait smile.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="Female Portrait Model" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Portraits</span>
+                                <h4 class="item-title">Expressions in Light</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial 2 -->
+                <div class="grid-item" data-category="commercial" data-src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80" data-title="Chronograph Gold" data-desc="Luxury wristwatch setup highlighting pristine gold detailing.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Commercial Watch" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Commercial</span>
+                                <h4 class="item-title">Chronograph Gold</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maternity 2 -->
+                <div class="grid-item" data-category="maternity" data-src="https://images.unsplash.com/photo-1504194184404-41150693589a?auto=format&fit=crop&w=1200&q=80" data-title="Dreamy Innocence" data-desc="High-key studio shot capturing the delicate innocence of a newborn.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504194184404-41150693589a?auto=format&fit=crop&w=800&q=80" alt="Newborn Sleeping" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Maternity</span>
+                                <h4 class="item-title">Dreamy Innocence</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weddings 3 -->
+                <div class="grid-item" data-category="weddings" data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80" data-title="Glow of the Bride" data-desc="Stunning pre-wedding bridal portrait emphasizing detailed gold jewelry.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Bride Portrait" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Weddings</span>
+                                <h4 class="item-title">Glow of the Bride</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portraits 3 -->
+                <div class="grid-item" data-category="portraits" data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1200&q=80" data-title="Golden Hour Glow" data-desc="Warm outdoor portrait utilizing natural rim lighting.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80" alt="Outdoor Sunset Portrait" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Portraits</span>
+                                <h4 class="item-title">Golden Hour Glow</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial 3 -->
+                <div class="grid-item" data-category="commercial" data-src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80" data-title="Ignite Running" data-desc="Dynamic commercial capture of professional athletic footwear.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Sneaker Commercial" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Commercial</span>
+                                <h4 class="item-title">Ignite Running</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maternity 3 -->
+                <div class="grid-item" data-category="maternity" data-src="https://images.unsplash.com/photo-1537673156864-5d2de08c17ff?auto=format&fit=crop&w=1200&q=80" data-title="First Steps" data-desc="Delicate macro shot of parents holding baby feet together.">
+                    <div class="grid-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537673156864-5d2de08c17ff?auto=format&fit=crop&w=800&q=80" alt="Baby Feet Portrait" class="grid-img">
+                        <div class="grid-hover-overlay">
+                            <div class="grid-hover-content">
+                                <span class="item-category">Maternity</span>
+                                <h4 class="item-title">First Steps</h4>
+                                <span class="view-btn-glow"><i class="fa-solid fa-expand"></i> View Frame</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Pricing Packages -->
+    <section id="pricing" class="pricing-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Luxury Services</span>
+                <h2 class="section-title">Luxury Packages & Pricing</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Package 1 -->
+                <div class="pricing-card glass-panel" data-package="Portrait Session">
+                    <div class="card-badge-placeholder"></div>
+                    <div class="card-header">
+                        <h3 class="package-name">Portrait Session</h3>
+                        <p class="package-description">Ideal for individuals, artists, and model lookbooks.</p>
+                        <div class="package-price">
+                            <span class="currency">₹</span><span class="price-val">12,500</span><span class="period"> / shoot</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="package-features">
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Individual Outdoor or Studio Session</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 2-Hour Dedicated Shoot Time</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 25 High-Resolution Edited Digitals</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Unlimited Outfit Changes</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Premium Retouching Included</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-secondary-outline btn-full select-package-btn">Choose Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 2 (VIP Wedding Story) -->
+                <div class="pricing-card glass-panel featured-card" data-package="VIP Wedding Story">
+                    <div class="card-badge">Best Value</div>
+                    <div class="card-header">
+                        <h3 class="package-name">VIP Wedding Story</h3>
+                        <p class="package-description">Full wedding documentary and custom luxury assets.</p>
+                        <div class="package-price">
+                            <span class="currency">₹</span><span class="price-val">1,50,000</span><span class="period"> / event</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="package-features">
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Pre-Wedding or Engagement Shoot</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Full Wedding & Reception Coverage</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 3-4 Minute Cinematic Trailer</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 200+ Fully Enhanced Digital Images</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Luxury Handcrafted Photobook Album</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Drone Cinematography Included</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary-glow btn-full select-package-btn">Choose Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="pricing-card glass-panel" data-package="Event Coverage">
+                    <div class="card-badge-placeholder"></div>
+                    <div class="card-header">
+                        <h3 class="package-name">Event Coverage</h3>
+                        <p class="package-description">Corporate events, fashion shows, or private celebrations.</p>
+                        <div class="package-price">
+                            <span class="currency">₹</span><span class="price-val">45,000</span><span class="period"> / day</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="package-features">
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Corporate, Birthdays, or Fashion Shows</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> Candid Shots + Professional Videography</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 6 Hours of Live Event Coverage</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 80+ Color Graded Digital Photos</li>
+                            <li><span class="feature-icon"><i class="fa-solid fa-check"></i></span> 1-Minute Social Media Highlight Video</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-secondary-outline btn-full select-package-btn">Choose Package</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserve Date Float-in Form Section -->
+    <section id="reserve" class="reserve-section section-padding">
+        <div class="reserve-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="reserve-wrapper">
+                <div class="reserve-info">
+                    <span class="text-gold subtitle-uppercase">Let's Create Magic</span>
+                    <h2 class="reserve-title">Reserve Your Cinematic Session</h2>
+                    <p class="reserve-text">Our dates fill up fast, especially for wedding seasons and editorial calendar blocks. Submit your desired date, and our booking manager will coordinate directly via WhatsApp to outline your custom storyboard.</p>
+                    
+                    <div class="info-badges">
+                        <div class="info-badge">
+                            <i class="fa-solid fa-bolt text-gold"></i>
+                            <div>
+                                <h4>Instant Booking Check</h4>
+                                <p>Replies via WhatsApp in 30 mins.</p>
+                            </div>
+                        </div>
+                        <div class="info-badge">
+                            <i class="fa-solid fa-shield-halved text-gold"></i>
+                            <div>
+                                <h4>Secured Custom Terms</h4>
+                                <p>Transparent pricing, custom storyboards.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reserve-form-container">
+                    <div class="reserve-glass-card glass-panel">
+                        <div class="card-header text-center">
+                            <h3>Check Availability</h3>
+                            <p>Fill out the details below to lock your date</p>
+                        </div>
+                        
+                        <form class="reserve-form" id="bookingForm">
+                            <div class="form-group">
+                                <label for="userName">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user input-icon"></i>
+                                    <input type="text" id="userName" name="name" placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="userPhone">WhatsApp Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-brands fa-whatsapp input-icon"></i>
+                                    <input type="tel" id="userPhone" name="phone" placeholder="Enter phone with country code" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="selectedPackage">Selected Package</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-camera input-icon"></i>
+                                    <select id="selectedPackage" name="package" required>
+                                        <option value="" disabled selected>Choose a package</option>
+                                        <option value="Portrait Session">Portrait Session (₹12,500)</option>
+                                        <option value="Event Coverage">Event Coverage (₹45,000)</option>
+                                        <option value="VIP Wedding Story">VIP Wedding Story (₹1,50,000)</option>
+                                        <option value="Custom Project">Custom Editorial/Cinematography</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-calendar input-icon"></i>
+                                    <input type="date" id="preferredDate" name="date" required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary-glow btn-full" id="submitBtn">
+                                <span class="btn-text">Check Date Availability</span>
+                                <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Studio Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Reach Out</span>
+                <h2 class="section-title">Studio Location & Contact</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card glass-panel text-center">
+                    <div class="contact-icon-wrapper">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3>Call / WhatsApp</h3>
+                    <p class="contact-detail"><a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p class="contact-sub">Direct studio reception line</p>
+                </div>
+
+                <div class="contact-card glass-panel text-center">
+                    <div class="contact-icon-wrapper">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Studio HQ</h3>
+                    <p class="contact-detail">Creative Block A1, Bandra Kurla, Mumbai, India</p>
+                    <p class="contact-sub">Prior appointments only</p>
+                </div>
+
+                <div class="contact-card glass-panel text-center">
+                    <div class="contact-icon-wrapper">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3>Email Support</h3>
+                    <p class="contact-detail"><a href="mailto:support@asvybe.com">support@asvybe.com</a></p>
+                    <p class="contact-sub">Send us your moodboards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2 class="footer-logo">AS<span>vybe</span> STUDIOS</h2>
+                <p>Timeless visual art framing the legends of tomorrow. Standard pricing is in Indian Rupees (INR). Fully customized international schedules available.</p>
+            </div>
+            
+            <div class="footer-social-links">
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 ASvybe Studios. All Rights Reserved.</p>
+                <p class="creator">Created by <a href="https://asvybe.com" target="_blank" rel="noopener">ASvybe</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Lightbox Modal -->
+    <div class="lightbox" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-arrow lightbox-arrow-left" id="lightboxPrev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-arrow lightbox-arrow-right" id="lightboxNext" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-info-bar">
+                <span class="lightbox-category" id="lightboxCategory">Weddings</span>
+                <h3 class="lightbox-title" id="lightboxTitle">Eternal Promises</h3>
+                <p class="lightbox-desc" id="lightboxDesc">A candid shot capturing the raw emotion of the vows ceremony.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="app.js"></script>
+</body>
+</html>
